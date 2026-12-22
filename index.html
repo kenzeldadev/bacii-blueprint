@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bac II Exam Blueprint</title>
+    <meta name="description" content="A local-first study map tool for Cambodian high school students preparing for the Baccalaureate II science exam." />
+    <meta property="og:title" content="Bac II Exam Blueprint" />
+    <meta property="og:description" content="A local-first study map tool for Cambodian high school students preparing for the Baccalaureate II science exam." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('bac2-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          var savedLang = localStorage.getItem('bac2-lang');
+          document.documentElement.lang = savedLang === 'kh' ? 'km' : 'en';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F9FAFB] text-[#111827] dark:bg-[#0B0F17] dark:text-[#F3F4F6] antialiased selection:bg-[#4F46E5]/15 selection:text-[#4F46E5] dark:selection:bg-[#818CF8]/25 dark:selection:text-[#E0E7FF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

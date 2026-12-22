@@ -1,0 +1,6 @@
+{
+  "name": "Bac II Exam Blueprint",
+  "description": "A local-first study map tool for Cambodian high school students preparing for the Baccalaureate II science exam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
